@@ -5,7 +5,20 @@
     <title>Keyboard event</title>
     <script src="script.js" defer></script>
 </head>
+<style>
+    .is-invalid {
+        border-color: red;
+    }
+    span {
+        color: red;
+    }
+</style>
 <body>
-
+    <div>
+        <label for="name">Name:</label>
+        <input id="name" name="name" type="text"/>
+        <p></p><span id="error-message"></span>
+    </div>
+    <p>Hello, <b class="name-output"></b></p>
 </body>
 </html>
